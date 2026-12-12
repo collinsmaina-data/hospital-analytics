@@ -69,7 +69,8 @@ The relational dataset (`75,592` total records across `4` normalized tables) cov
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/collinsmaina-data/hospital-analytics.git
+
    ```
 2. Load the database into MySQL:
    ```bash
