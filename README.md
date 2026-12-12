@@ -2,7 +2,7 @@
 
 An end-to-end healthcare data analytics project analyzing **27,891 patient encounters** across **~1,000 patients** (modeled on Massachusetts General Hospital records). Using **MySQL** for relational querying and **Tableau Public** for interactive visualization, this project uncovers multi-year admission trends, encounter duration splits, high-frequency vs. high-cost procedures, payer claim averages, and 30-day patient readmission behavior.
 
-**[View the Live Interactive Tableau Dashboard](https://tableau.com)**
+🔗 **[View the Live Interactive Tableau Dashboard](https://tableau.com)**
 
 ---
 
@@ -25,10 +25,10 @@ The relational dataset (`75,592` total records across `4` normalized tables) cov
 
 ---
 
-##  Business Objectives & Key Findings
+## 🔍 Business Objectives & Key Findings
 
 ### Objective 1: Encounters Overview
-* **Multi-Year Volume & Care Mix:** Sliced annual encounters (`2011–2022`) across six encounter classes (`ambulatory`, `outpatient`, `wellness`, `urgentcare`, `emergency`, and `inpatient`) using conditional aggregation (`SUM(CASE WHEN ...)`). Ambulatory and outpatient visits consistently account for the majority of hospital volume, with a notable spike in 2014 and 2021.
+* **Multi-Year Volume & Care Mix:** Sliced annual encounters (`2011–2022`) across six encounter classes (`ambulatory`, `outpatient`, `wellness`, `urgentcare`, `emergency`, and `inpatient`) using conditional aggregation (`SUM(CASE WHEN ...)`). Ambulatory and outpatient visits consistently account for the majority of hospital volume, with notable spikes in 2014 and 2021.
 * **Encounter Length Distribution:** Calculated exact visit durations using `TIMESTAMPDIFF`:
   * **Under 24 Hours:** `26,739` encounters (**95.87%**)
   * **Over 24 Hours:** `1,152` encounters (**4.13%**)
@@ -68,7 +68,7 @@ The relational dataset (`75,592` total records across `4` normalized tables) cov
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com<your-username>/hospital-analytics.git
+   git clone https://github.com
    ```
 2. Load the database into MySQL:
    ```bash
