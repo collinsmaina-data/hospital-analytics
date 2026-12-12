@@ -10,8 +10,6 @@ An end-to-end healthcare data analytics project analyzing **27,891 patient encou
 
 ![Hospital Analytics Dashboard](dashboard_preview.png)
 
-*(Tip: Take a screenshot of your Tableau Public dashboard, save it as `dashboard_preview.png` in your repo folder, and GitHub will render it right here.)*
-
 ---
 
 ## Dataset & Schema Overview
