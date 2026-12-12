@@ -2,7 +2,7 @@
 
 An end-to-end healthcare data analytics project analyzing **27,891 patient encounters** across **~1,000 patients** (modeled on Massachusetts General Hospital records). Using **MySQL** for relational querying and **Tableau Public** for interactive visualization, this project uncovers multi-year admission trends, encounter duration splits, high-frequency vs. high-cost procedures, payer claim averages, and 30-day patient readmission behavior.
 
-🔗 **[View the Live Interactive Tableau Dashboard](https://tableau.com)**
+**[View the Live Interactive Tableau Dashboard](https://tableau.com)**
 
 ---
 
