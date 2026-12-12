@@ -82,8 +82,8 @@ The relational dataset (`75,592` total records across `4` normalized tables) cov
 ## Author
 
 **Collins Maina**  
-* **Tableau Public:** https://tableau.com
-* **LinkedIn:** linkedin.com/in/collinsmaina1997
+* **Tableau Public:** https://public.tableau.com/app/profile/collins.maina/viz/HospitalAnalyticsDashboard_17970757215580/Dashboard1?publish=yes
+* **LinkedIn:** https://linkedin.com/in/collinsmaina1997
 * **GitHub:** https://github.com/collinsmaina-data
 
 
