@@ -83,7 +83,7 @@ The relational dataset (`75,592` total records across `4` normalized tables) cov
 
 **Collins Maina**  
 * **Tableau Public:** https://tableau.com
-* **LinkedIn:** https://linkedin.com
-* **GitHub:** https://github.com
+* **LinkedIn:** linkedin.com/in/collinsmaina1997
+* **GitHub:** https://github.com/collinsmaina-data
 
 
